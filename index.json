@@ -1,0 +1,273 @@
+{
+    "format": 1,
+    "note": "Unofficial mods for Wreckfest 2, for the WF2 Mod Launcher. Not made, endorsed or supported by THQ Nordic.",
+    "game": "A8BC6F14C39BA3011CC6BFE73831464156AF5069CA83087F3EBE0690BFF45426",
+    "build": "27480312",
+    "needs": "3.6",
+    "launcher": {
+        "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/launcher-3.7-4b52bd74e4.exe",
+        "size": 351232,
+        "sha256": "4B52BD74E4B0C9FE32338A51110F89FAA657051C61D32C826B6E132BD07F3439",
+        "version": "3.7.0.0"
+    },
+    "base": {
+        "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/base-9c3d8ae20a.zip",
+        "size": 110867,
+        "sha256": "9C3D8AE20A5D7D0AC396F76B09651049B3C85E951B2C7C58BD90619BCDDFFB67"
+    },
+    "items": [
+        {
+            "kind": "car",
+            "id": "corv8",
+            "name": "Corvane GP8",
+            "info": "Blue, no. 8, supercharged straight eight",
+            "key": "B9444951A3B12953145D5C2F4BAF9F302D6237F2FB8A1A33549E0EDEEB68E57C",
+            "sum": "4324ED210A2F9488C57EAEAC2B332FB396FDE5262D50BFEE49DF55AE655C5097",
+            "full": 209457674,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/corv8-e269be50ed.zip",
+            "size": 44849282,
+            "sha256": "E269BE50EDED46F3632D66EF4A5B5F6378ECB32B7F31CE3B0D629889098F92E6"
+        },
+        {
+            "kind": "car",
+            "id": "dunm8",
+            "name": "Dunmore Board Special",
+            "info": "Black and gold, no. 14, for the board ovals",
+            "key": "97C85A22E8516981BEA2B4B5FF8D0757B4C63C7B63BA48295F3FE676B55B9ACD",
+            "sum": "797C47437A6DBCF8357E14B4E99A146CEC028740CFB35280D1572D507B1B9F94",
+            "full": 199696947,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/dunm8-4d0948ae3b.zip",
+            "size": 41185035,
+            "sha256": "4D0948AE3BF73004A82D952D1B0830117CE17277D2120E94D71CA1210A094191"
+        },
+        {
+            "kind": "car",
+            "id": "eise4",
+            "name": "Eisenbrandt GP14",
+            "info": "White, no. 17, 1914 Grand Prix two-seater",
+            "key": "1CFBA3ABA569225FFC815F5D35535D567F2027F7B12C91F2A1FDDC373B1A276A",
+            "sum": "4212E5015C9AE09F8AFA5026065534AB4B9FBA7D1C2C5FE27D519A43EED5E93F",
+            "full": 199927735,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/eise4-c469e0cbfb.zip",
+            "size": 43077059,
+            "sha256": "C469E0CBFB6160C8828EE8776F2C2A96AE7246137673BB34CC100C28F34F4FA6"
+        },
+        {
+            "kind": "car",
+            "id": "grav4",
+            "name": "Gravanti Colosso 28",
+            "info": "Red, no. 3, 28-litre record giant with chain drive",
+            "key": "FDA98F85C438C3DC9ACC061FF77632DF1FA54416B255F8FE26A9121E6D0069C7",
+            "sum": "F1841397FBD7B0351695F707312786073C3E4CF9C52C4C26E72B859C0B09CFA4",
+            "full": 197832710,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/grav4-047c61054e.zip",
+            "size": 40296537,
+            "sha256": "047C61054E214B2CB8A7D23453173619257648A311C1A2B004781CF805BCCDCB"
+        },
+        {
+            "kind": "car",
+            "id": "harz6",
+            "name": "Harzberg V16",
+            "info": "Grey, no. 4, rear engine",
+            "key": "FF34C43DE4344069D94C45E5AED3E8D3F356B3179A7E19D0D6CD1E9716D97D52",
+            "sum": "BE1F1C6E6244D83266A577FF8E0812D526EFEC8B10F1AA02B4BBD527A2EF950C",
+            "full": 206951327,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/harz6-23f9db8589.zip",
+            "size": 44863407,
+            "sha256": "23F9DB858931DBE736A7D28A95C66E4EDAD50FA20D02B524FCB9AFC4949A0C3B"
+        },
+        {
+            "kind": "car",
+            "id": "rave4",
+            "name": "Ravensby Blower 4.5",
+            "info": "Green, no. 9, heavy supercharged tourer",
+            "key": "33174D979A9D7FBCBA61C438F3090F81AF367D3EE3F9D5D263CFFF81DB1EDECE",
+            "sum": "4AED71586A5051C005E7BD04249AF7C7E6435F3BCEB8C860F06A9F54553A785B",
+            "full": 201053379,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/rave4-647042b0db.zip",
+            "size": 41665302,
+            "sha256": "647042B0DBEAB4ABAE70EB0AA71677AD9C1DDFFB6DB9A604A843DF3D9F50EB68"
+        },
+        {
+            "kind": "car",
+            "id": "reis8",
+            "name": "Reissner R35",
+            "info": "Silver, no. 12, long low nose",
+            "key": "582A4D4504D8DBFA4CEECCDEE0A4348E670AD51D69DF78F54333FD4534F715EB",
+            "sum": "8481168DBD08B18648720507E2FBD6F0488E91E03E0A8B5A1B91101859434BB8",
+            "full": 207429076,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/reis8-af7eb3f819.zip",
+            "size": 45782395,
+            "sha256": "AF7EB3F819A152423E36750031E2E80C74A07D6AFEE09C44A6B1CF166BEEFCE7"
+        },
+        {
+            "kind": "car",
+            "id": "sauv8",
+            "name": "Sauvigne Type 26",
+            "info": "Blue, no. 30, light and quick to turn",
+            "key": "BF68F03201F9AFD9C63772D736E0C221CD911D8EA61BE4D2E7EC8BF62A446F9B",
+            "sum": "DD885C6BC76B7948071D438641D51B13B7F8241AFA6632A55096F85EA6AB0732",
+            "full": 202146976,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/sauv8-09f202d4a7.zip",
+            "size": 43883634,
+            "sha256": "09F202D4A743BCCB0FC131EA48C67464ECBE41DC907D220BDB84E1B4256FF542"
+        },
+        {
+            "kind": "car",
+            "id": "thrn6",
+            "name": "Thornbury R6",
+            "info": "Green, no. 5, the easiest to drive",
+            "key": "57963B3A09878922A567AC45D78D65BEF12D5D5DAC7D7BBF75DAD663131D5F0F",
+            "sum": "7D4CA826BBCE5047EC4B37FB3E605B523F35AFE403A494D8A2FA488B922338F7",
+            "full": 206524845,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/thrn6-14caa52e98.zip",
+            "size": 42993013,
+            "sha256": "14CAA52E98582D5674067251427ECC146FAE5E3C6DBAF00BC15CC71BF46A46BE"
+        },
+        {
+            "kind": "car",
+            "id": "valt8",
+            "name": "Valtorre 8C",
+            "info": "Red, no. 26, light and quick to turn",
+            "key": "4B15585D09204A70DDD3E49A7561DB0B548F7759797EC74A85ECEEBD4834CEE2",
+            "sum": "EDDB21A6E36009AFCF6E5431DED7BC63C44CB48CDC295F479B1AEAA82CD85819",
+            "full": 210160985,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/valt8-0618b804ad.zip",
+            "size": 44134941,
+            "sha256": "0618B804AD1608E4A4F02A22D92243937E2D6DE3E2BBD6BD0238AED58680DF91"
+        },
+        {
+            "kind": "track",
+            "id": "alderbrugge",
+            "name": "Alderbrugge",
+            "info": "Narrow and nearly flat, 2.0 km",
+            "key": "825D1954CD4E94127BAA8596578FD41AF1920EA34316EA364EC0ACF094DF6DDF",
+            "sum": "825D1954CD4E94127BAA8596578FD41AF1920EA34316EA364EC0ACF094DF6DDF",
+            "full": 88536752,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/alderbrugge-7d4fb6fe0c.zip",
+            "size": 76757271,
+            "sha256": "7D4FB6FE0CF74206A82357B08B3E235EC529831E9D67677059889C36790484CD"
+        },
+        {
+            "kind": "track",
+            "id": "brackmoor",
+            "name": "Brackmoor Motor Course",
+            "info": "Wide speed course, 2.0 km",
+            "key": "F73726811F29E611C8006D82ED04058FE70B9816B3A61DA4F35EDFEB5CEC9649",
+            "sum": "F73726811F29E611C8006D82ED04058FE70B9816B3A61DA4F35EDFEB5CEC9649",
+            "full": 84893387,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/brackmoor-694f1fc8bb.zip",
+            "size": 72028110,
+            "sha256": "694F1FC8BB5BD89A23BD2D48FAD49A52F332A3EA227FEFD12E86F2645A2CD093"
+        },
+        {
+            "kind": "track",
+            "id": "halden",
+            "name": "Halden Boards",
+            "info": "Short board oval, 0.8 km",
+            "key": "3CDCF177DF5EE20E5C8A6451485ABBECE98E09C0F5657DBDEA954598138D5438",
+            "sum": "3CDCF177DF5EE20E5C8A6451485ABBECE98E09C0F5657DBDEA954598138D5438",
+            "full": 80977272,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/halden-78950eb128.zip",
+            "size": 68834188,
+            "sha256": "78950EB1286A7AAD2342FA70F872736DBDE9C26F462539FED57876322BE55628"
+        },
+        {
+            "kind": "track",
+            "id": "orsenne",
+            "name": "Val d'Orsenne",
+            "info": "Long road course with big climbs, 8.7 km",
+            "key": "2B7B39DDC28DE85CEF430430D1537EDADB438973F4E8D47D968B3CC234FFCCD3",
+            "sum": "2B7B39DDC28DE85CEF430430D1537EDADB438973F4E8D47D968B3CC234FFCCD3",
+            "full": 111716526,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/orsenne-6146373b39.zip",
+            "size": 99001242,
+            "sha256": "6146373B39C00A9E2E3EFC5C9CC152DFC759927DEE86A746F353F05636566B51"
+        },
+        {
+            "kind": "track",
+            "id": "savrano",
+            "name": "Porto Savrano",
+            "info": "Streets along the harbour, 2.6 km, hilly",
+            "key": "8769D461E244B9E08305E005843DF3F69CFD19DE127BB3EB57C52BF6D24F81F0",
+            "sum": "8769D461E244B9E08305E005843DF3F69CFD19DE127BB3EB57C52BF6D24F81F0",
+            "full": 75469034,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/savrano-084b2ec70c.zip",
+            "size": 67354683,
+            "sha256": "084B2EC70CE6ACF4FC2CCA965C6922150F93BC8DD50D93EECDFFAB0F20B7EB6F"
+        }
+    ],
+    "packs": [
+        {
+            "id": "prewar20",
+            "title": "Pre-War Racers",
+            "info": "Five racing cars from 1911 to 1930",
+            "kind": "cars",
+            "order": 5,
+            "cars": [
+                "grav4",
+                "eise4",
+                "sauv8",
+                "dunm8",
+                "rave4"
+            ],
+            "tracks": []
+        },
+        {
+            "id": "gp30",
+            "title": "1930s Grand Prix",
+            "info": "Front and rear engined open-wheelers",
+            "kind": "cars",
+            "order": 10,
+            "cars": [
+                "corv8",
+                "reis8",
+                "harz6",
+                "valt8",
+                "thrn6"
+            ],
+            "tracks": []
+        },
+        {
+            "id": "tracks_oldworld",
+            "title": "Old World Tracks",
+            "info": "Banked courses, board ovals and road courses from before the war",
+            "kind": "tracks",
+            "order": 10,
+            "cars": [],
+            "tracks": [
+                "brackmoor",
+                "halden",
+                "savrano",
+                "alderbrugge",
+                "orsenne"
+            ]
+        },
+        {
+            "id": "all_prewar",
+            "title": "Pre-War Racing",
+            "info": "Racing cars from 1911 to the 1930s, with the old-world tracks",
+            "kind": "both",
+            "order": 10,
+            "cars": [
+                "grav4",
+                "eise4",
+                "sauv8",
+                "dunm8",
+                "rave4",
+                "corv8",
+                "reis8",
+                "harz6",
+                "valt8",
+                "thrn6"
+            ],
+            "tracks": [
+                "brackmoor",
+                "halden",
+                "savrano",
+                "alderbrugge",
+                "orsenne"
+            ]
+        }
+    ]
+}
