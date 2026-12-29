@@ -11,11 +11,23 @@
         "version": "4.0.0.0"
     },
     "base": {
-        "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/base-0cfcb4170f.zip",
-        "size": 111242,
-        "sha256": "0CFCB4170FFCA1662CB39AF81641F5552492BD2042489F7C35DDCB1127FA40D0"
+        "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/base-1e5c4d4f06.zip",
+        "size": 178224,
+        "sha256": "1E5C4D4F06D3F72C790C53B1FB5B0758F8F9131B1FA454DEFA40B92C75FBA92A"
     },
     "items": [
+        {
+            "kind": "car",
+            "id": "ald12",
+            "name": "Aldermoor AX9 GTP",
+            "info": "Dark green, cream and gold, no. 57, mid-engined V12, rear-wheel drive",
+            "key": "809E21378AE2CD6839F439526A53A876A97C1B1A664F805C52D567368E79E6BA",
+            "sum": "506DAD1A738E594A9EDC01C39856A0D17443876A1038564465AC6B8324AD3AAD",
+            "full": 283689936,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/ald12-5d7f28f5db.zip",
+            "size": 68730073,
+            "sha256": "5D7F28F5DB0ECE470762C9C3D2D301D5F1256215FA3523E19FD59DAFB3CD9961"
+        },
         {
             "kind": "car",
             "id": "corv8",
@@ -78,6 +90,42 @@
         },
         {
             "kind": "car",
+            "id": "kesk6",
+            "name": "Kestringer K62 GTP",
+            "info": "White, gold and red, no. 68, mid-engined turbo flat six, rear-wheel drive",
+            "key": "59C132045B49648DC0090FFC0D24D82E935683E295C0FBD29EE8591DD39D2768",
+            "sum": "30535690B460CE8B9F6FE4813C81FF6BD3C453BA69C92D116F872A6EF15529D6",
+            "full": 288719988,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/kesk6-b61ed51800.zip",
+            "size": 71274127,
+            "sha256": "B61ED51800479BCB8113EFB056E5BCBD90E51413F96C09ACE38044283BF7E386"
+        },
+        {
+            "kind": "car",
+            "id": "kett8",
+            "name": "Kettering Vista GT",
+            "info": "Cream with green ribbon, no. 31, V8, rear-wheel drive",
+            "key": "F6D90676F637F1BD79E4B9CEF804AC1FE81137518654065C725D3E6A82B19F24",
+            "sum": "D486681FEF53D003895B991E8B361154FBAEB20FF6B0E739D3865C489253A704",
+            "full": 291707467,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/kett8-58b9692ffa.zip",
+            "size": 71776344,
+            "sha256": "58B9692FFA3B816B27A34B5B451FA357656E35FB9C961AE20829656463F12FE5"
+        },
+        {
+            "kind": "car",
+            "id": "ratt6",
+            "name": "Rathmann Turbo K",
+            "info": "Plain orange, no. 16, twin-turbo flat six, rear-wheel drive",
+            "key": "BC19A714ECF32EB68F120BF6BD555F416A9131BBCE7A5486195348F32C71C8D2",
+            "sum": "F2EE3945DD45DE7E4EE93B5A808AFAF004BC39A3D310CAB39775A1347A5E69D9",
+            "full": 286263443,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/ratt6-30557dc152.zip",
+            "size": 69626250,
+            "sha256": "30557DC15258B1449CB9549DB950B7ABCC3605E2C2FB0708A54B9C7B23314D24"
+        },
+        {
+            "kind": "car",
             "id": "rave4",
             "name": "Ravensby Blower 4.5",
             "info": "Green, no. 9, heavy supercharged tourer",
@@ -87,6 +135,18 @@
             "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/rave4-d776b0b77a.zip",
             "size": 44641335,
             "sha256": "D776B0B77A6F84ACED26E99B4B8AC404E98521C05F9B88C3B5062DD81AC186CE"
+        },
+        {
+            "kind": "car",
+            "id": "redm8",
+            "name": "Redmayne Vandal GT",
+            "info": "White, red and blue waves, no. 67, big-block V8, rear-wheel drive",
+            "key": "6EA0DAA76492AE77EBC6F0C7C9D05381A222A45AC72CD6B1DFB26B6AE563B247",
+            "sum": "E737574E7DEE73B537C340EBEC3D9A7DA9F7AD7C5606219195AE5CF12493A9F7",
+            "full": 288890639,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/redm8-fc89d130cf.zip",
+            "size": 70093650,
+            "sha256": "FC89D130CF7D39342492123429038826D9FC7BDBC330B9DB925AA6E562DCD2D8"
         },
         {
             "kind": "car",
@@ -126,6 +186,30 @@
         },
         {
             "kind": "car",
+            "id": "tsug6",
+            "name": "Tsukigane T88 GTP",
+            "info": "White over crimson, no. 38, mid-engined twin-turbo V6, rear-wheel drive",
+            "key": "56619E2C2A048A9B0E75E9B74BD1413C366F9D1959BDE664B96136A6B7A2B4F7",
+            "sum": "3CBED0EF5617040BDC4C86C9BE0E1BDB65A6F17FFBCCD6A943CF6A2EAF490318",
+            "full": 287402650,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/tsug6-21bd707248.zip",
+            "size": 71097962,
+            "sha256": "21BD707248F828A73A1634DFBD728164DDD52272BD993CA64584E501E4032FAB"
+        },
+        {
+            "kind": "car",
+            "id": "tsuz6",
+            "name": "Tsukigane S28 Turbo",
+            "info": "White with orange, red and navy fan, no. 24, turbo straight six, rear-wheel drive",
+            "key": "988FCE51259CF6CD4B3D2F1E335061B7C0CE67958D07EFEA8DDC8B3ECEB7AC7E",
+            "sum": "A172059A257D9B239B7F46D61CC242F8014A64845F43983143BF52E3F128CE4F",
+            "full": 284634139,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/tsuz6-de2d5b3fa4.zip",
+            "size": 68520764,
+            "sha256": "DE2D5B3FA462C4410904AF6B15BCEAF725F8D8AD8E78BB97AB34A70A6F71AA54"
+        },
+        {
+            "kind": "car",
             "id": "valt8",
             "name": "Valtorre 8C",
             "info": "Red, no. 26, light and quick to turn",
@@ -135,6 +219,30 @@
             "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/valt8-79839fa050.zip",
             "size": 47259344,
             "sha256": "79839FA050C6B5A82A68E28504727285C08820E1BD50BB252E8A965D15B022BB"
+        },
+        {
+            "kind": "car",
+            "id": "varc6",
+            "name": "Varnholt 3.5 Leicht",
+            "info": "White with blue and red ribbons, no. 25, racing straight six, rear-wheel drive",
+            "key": "DB0C773F08392B5E4F8DAB06405AF5540A129B40930F178F9A51E7173E12B7C2",
+            "sum": "553DD5456F743A3912F061DF96FF3EBBB79EF4CB6A39695ED55F3F427AB7DA0D",
+            "full": 297765653,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/varc6-762bf81d10.zip",
+            "size": 77330855,
+            "sha256": "762BF81D10BEDDAC07F037A00C189F2EC9F9DC95CFBDA9C431F29A22AC946E67"
+        },
+        {
+            "kind": "car",
+            "id": "whit4",
+            "name": "Whitlock Mesa Turbo",
+            "info": "White with blue and red wedges, no. 52, turbo four, rear-wheel drive",
+            "key": "C23E59CAC7E3F187DFC0C3193048E1DE839DBE53FAF568C91ED232F4C9B21BE9",
+            "sum": "38C1FAD488CB0E8AA7951CA4927FCFE58DFBC5CA3DAF36166D8102E259280414",
+            "full": 289933952,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/whit4-746d514c98.zip",
+            "size": 71985682,
+            "sha256": "746D514C984FA85BFF0D136C4651991C8CED1B825B7AD0CD18044582824D8F84"
         },
         {
             "kind": "track",
@@ -268,6 +376,25 @@
                 "alderbrugge",
                 "orsenne"
             ]
+        },
+        {
+            "id": "imsa3",
+            "title": "IMSA Legends",
+            "info": "Three rivals from each era: 1970s wide-bodies, early 1980s turbos and prototypes",
+            "kind": "cars",
+            "order": 96,
+            "cars": [
+                "varc6",
+                "kett8",
+                "redm8",
+                "ratt6",
+                "whit4",
+                "tsuz6",
+                "kesk6",
+                "tsug6",
+                "ald12"
+            ],
+            "tracks": []
         }
     ]
 }
