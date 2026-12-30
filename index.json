@@ -105,12 +105,12 @@
             "id": "kett8",
             "name": "Kettering Vista GT",
             "info": "Cream with green ribbon, no. 31, V8, rear-wheel drive",
-            "key": "F6D90676F637F1BD79E4B9CEF804AC1FE81137518654065C725D3E6A82B19F24",
-            "sum": "D486681FEF53D003895B991E8B361154FBAEB20FF6B0E739D3865C489253A704",
-            "full": 291707467,
-            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/kett8-58b9692ffa.zip",
-            "size": 71776344,
-            "sha256": "58B9692FFA3B816B27A34B5B451FA357656E35FB9C961AE20829656463F12FE5"
+            "key": "C5FBC70765741523686FE221E9A29C353FC9995924EF952CFD0A364B7DB1D9E3",
+            "sum": "531C6EDD3DE142851E61772171ED1E429407A9DCA099724377A7794785093AD1",
+            "full": 291716293,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/kett8-437e05d25c.zip",
+            "size": 71791104,
+            "sha256": "437E05D25C98BE246D0E223D1DEB590D33084DA338CB70F1E26A98D7E14C2095"
         },
         {
             "kind": "car",
@@ -141,12 +141,12 @@
             "id": "redm8",
             "name": "Redmayne Vandal GT",
             "info": "White, red and blue waves, no. 67, big-block V8, rear-wheel drive",
-            "key": "6EA0DAA76492AE77EBC6F0C7C9D05381A222A45AC72CD6B1DFB26B6AE563B247",
-            "sum": "E737574E7DEE73B537C340EBEC3D9A7DA9F7AD7C5606219195AE5CF12493A9F7",
-            "full": 288890639,
-            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/redm8-fc89d130cf.zip",
-            "size": 70093650,
-            "sha256": "FC89D130CF7D39342492123429038826D9FC7BDBC330B9DB925AA6E562DCD2D8"
+            "key": "EB762C3D9314CCAF8D098376821CFB8E5626FDC60917E82608226217034EF5E8",
+            "sum": "9CB5FC731FBDE2CF5B503247F63AB060538B6452A5BC335253ACAF3E18D7D9E2",
+            "full": 288618893,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/redm8-47c8b18fe5.zip",
+            "size": 69895485,
+            "sha256": "47C8B18FE566484BC39F0A5F9FDB66F1078AA9E46A16AF957D6F987F6D9168D0"
         },
         {
             "kind": "car",
@@ -201,12 +201,12 @@
             "id": "tsuz6",
             "name": "Tsukigane S28 Turbo",
             "info": "White with orange, red and navy fan, no. 24, turbo straight six, rear-wheel drive",
-            "key": "988FCE51259CF6CD4B3D2F1E335061B7C0CE67958D07EFEA8DDC8B3ECEB7AC7E",
-            "sum": "A172059A257D9B239B7F46D61CC242F8014A64845F43983143BF52E3F128CE4F",
-            "full": 284634139,
-            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/tsuz6-de2d5b3fa4.zip",
-            "size": 68520764,
-            "sha256": "DE2D5B3FA462C4410904AF6B15BCEAF725F8D8AD8E78BB97AB34A70A6F71AA54"
+            "key": "EF070999E159CCBA79DEB3D9FEC856FA74C11007FC965A1BE378948784EE3AAF",
+            "sum": "B6ADAD9F0AE1191B51C99C6B3D69916B5B5642686633C6282019D14CAF9AEEC8",
+            "full": 284787465,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/tsuz6-202b0b5e88.zip",
+            "size": 68228989,
+            "sha256": "202B0B5E8812F0A30BDC113AAAE5434C717F6DAEFCB0FD28731EEC2AF8C20E26"
         },
         {
             "kind": "car",
@@ -237,12 +237,12 @@
             "id": "whit4",
             "name": "Whitlock Mesa Turbo",
             "info": "White with blue and red wedges, no. 52, turbo four, rear-wheel drive",
-            "key": "C23E59CAC7E3F187DFC0C3193048E1DE839DBE53FAF568C91ED232F4C9B21BE9",
-            "sum": "38C1FAD488CB0E8AA7951CA4927FCFE58DFBC5CA3DAF36166D8102E259280414",
-            "full": 289933952,
-            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/whit4-746d514c98.zip",
-            "size": 71985682,
-            "sha256": "746D514C984FA85BFF0D136C4651991C8CED1B825B7AD0CD18044582824D8F84"
+            "key": "99DF208ABAE13D8383118AD927CA4F810138E3CB3D7B39F10EDFC7BEEDB459CB",
+            "sum": "35900EA7F517DC8AC5504BC3809310D8F7D56CB575F73AFC935ABA99B6C5363F",
+            "full": 289944971,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/whit4-08bb6b643b.zip",
+            "size": 71964296,
+            "sha256": "08BB6B643B9CC65EAA40B9B4C48E2383F603B88F7F6CF2897ED91C1B0ED8CF89"
         },
         {
             "kind": "track",
