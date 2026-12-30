@@ -5,15 +5,15 @@
     "build": "27480312",
     "needs": "3.6",
     "launcher": {
-        "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/launcher-4.0-63cd275c16.exe",
-        "size": 397312,
-        "sha256": "63CD275C16CF1BDD39DD679F22ACFCECEBC2EE6F8AF1EE9805AD3451C79B3789",
-        "version": "4.0.0.0"
+        "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/launcher-4.5-e63475be47.exe",
+        "size": 7150592,
+        "sha256": "E63475BE470B8EE854D791B4975ACF708E45429E2DC2C3FFEC85907F3A5ACE5A",
+        "version": "4.5.0.0"
     },
     "base": {
-        "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/base-1e5c4d4f06.zip",
-        "size": 178224,
-        "sha256": "1E5C4D4F06D3F72C790C53B1FB5B0758F8F9131B1FA454DEFA40B92C75FBA92A"
+        "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/base-3d39cf6042.zip",
+        "size": 178314,
+        "sha256": "3D39CF6042EE63459D36157EBF0C175BC81A1B6F7D0DC7291860F33867653F31"
     },
     "items": [
         {
