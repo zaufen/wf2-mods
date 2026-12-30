@@ -11,9 +11,9 @@
         "version": "4.5.0.0"
     },
     "base": {
-        "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/base-a1cb1242e5.zip",
-        "size": 284568,
-        "sha256": "A1CB1242E511016F1BD09019EE90153DDF394BAE4A8F225119FAB8E00D01B462"
+        "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/base-867444ef2b.zip",
+        "size": 341100,
+        "sha256": "867444EF2BF0C8C0E826587DA33262951D504779B4572BA6D15FAA29BF30D3F2"
     },
     "items": [
         {
@@ -30,15 +30,27 @@
         },
         {
             "kind": "car",
+            "id": "ambr8",
+            "name": "Ambrose Hobgoblin",
+            "info": "White and red, no. 62, 406 V8, rear-wheel drive",
+            "key": "A5F571216EB16495EF691DDCBC4E5F58595AA1BEC2C436097F676F75BECA3A81",
+            "sum": "A5F571216EB16495EF691DDCBC4E5F58595AA1BEC2C436097F676F75BECA3A81",
+            "full": 226321055,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/ambr8-39dfc433c1.zip",
+            "size": 57090527,
+            "sha256": "39DFC433C12877D33C1BBAA73873041544342F53769210BF892568E93833C5E9"
+        },
+        {
+            "kind": "car",
             "id": "burd8",
             "name": "Burdette Cottonmouth",
             "info": "Black, no. 6, 406 V8, rear-wheel drive",
-            "key": "0ECB3C627E3D8017EBA96700465F8256161546B290D4CF28077C29CE702E9BD4",
-            "sum": "25A78501B18C60EB2C2616208E966350CC9B05EDCD61F7409092E6ED86FDA013",
-            "full": 289869493,
-            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/burd8-a0a62740ef.zip",
-            "size": 74315524,
-            "sha256": "A0A62740EFE88CAAA55F140A9A00F4245C5D23CAE37EE6EAE8BBCC2803170DFE"
+            "key": "1F84C55D9550A98680B1B5EAC23538D6CF4E611BEA7DF03DDBEF8FB985B45901",
+            "sum": "B0A95008D0482586BBBB32BAAB1ECB5EBCF5010768ADF4FAFD2F73D5B1389F20",
+            "full": 295604910,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/burd8-903a2d5853.zip",
+            "size": 77329872,
+            "sha256": "903A2D585337E4B28C6D7FD68CF65C5B741074B8B7A4D433FEF70A8AD5A74AC7"
         },
         {
             "kind": "car",
@@ -51,6 +63,18 @@
             "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/corv8-292c4089ea.zip",
             "size": 47706572,
             "sha256": "292C4089EA572CEB0F009FF5AE8A758C27D868786E7A63BCAB65C03351B15DA3"
+        },
+        {
+            "kind": "car",
+            "id": "delm8",
+            "name": "Delmont Sidewinder",
+            "info": "Purple, no. 37, 406 V8, rear-wheel drive",
+            "key": "1D66BD56F9615F177AC1E1CD97DBCA2B50BE8B277A5C253C706E1CA4B943EAAD",
+            "sum": "1D66BD56F9615F177AC1E1CD97DBCA2B50BE8B277A5C253C706E1CA4B943EAAD",
+            "full": 229069575,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/delm8-14ba73548f.zip",
+            "size": 66404371,
+            "sha256": "14BA73548F05382931FC4C20CF3480D0DD472695928EB5E74E28E21E1D7FFB07"
         },
         {
             "kind": "car",
@@ -105,12 +129,12 @@
             "id": "kelb8",
             "name": "Kelbourne Copperhead",
             "info": "Black, no. 41, 406 V8, rear-wheel drive",
-            "key": "825DF9F8483B7FDFD1B0CC0FAA6605700DBEECD4092DC904D7BE6B3F3B5044DB",
-            "sum": "8C394E90C32933A2F2495C5584DA2E07C4DEDF4EFF9B5B5820C97BE7B7CA21BA",
-            "full": 286772560,
-            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/kelb8-c930129f57.zip",
-            "size": 73375413,
-            "sha256": "C930129F5764FD5A19BA1FD4B260595FFCA45BF2C9492E1A9BAEA5DE68D7F876"
+            "key": "21BE508DB21D0B9B6134A942673FA64CC76DC2CEED7AAED73A590D6A71C41F75",
+            "sum": "651F4272475C18763060D73AF7D0A49EF111ED7CB6EC5114911323AF6778EB56",
+            "full": 290347146,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/kelb8-0081a532cf.zip",
+            "size": 75230903,
+            "sha256": "0081A532CF778A0CC9CECA0832B69F2F5ECB6CFC7F8322D51360E30463AC6EF8"
         },
         {
             "kind": "car",
@@ -135,6 +159,18 @@
             "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/kett8-437e05d25c.zip",
             "size": 71791104,
             "sha256": "437E05D25C98BE246D0E223D1DEB590D33084DA338CB70F1E26A98D7E14C2095"
+        },
+        {
+            "kind": "car",
+            "id": "marl8",
+            "name": "Marlowe Diamondback",
+            "info": "Green sunburst, no. 28, 406 V8, rear-wheel drive",
+            "key": "7FCABB547726BA607606673F9EE30FFAF4BCD5B869E23922BD59AC8445189099",
+            "sum": "7FCABB547726BA607606673F9EE30FFAF4BCD5B869E23922BD59AC8445189099",
+            "full": 306629153,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/marl8-131f78d67a.zip",
+            "size": 83872311,
+            "sha256": "131F78D67A92566D8F3D9DC2F603B16F243F73C3ED96D1001EFEFCE6F6ED298E"
         },
         {
             "kind": "car",
@@ -475,6 +511,25 @@
             ]
         },
         {
+            "id": "all_dirtnight",
+            "title": "1970s Dirt Oval Night",
+            "info": "Five 1970s dirt racers on three ovals",
+            "kind": "both",
+            "order": 45,
+            "cars": [
+                "kelb8",
+                "burd8",
+                "ambr8",
+                "marl8",
+                "delm8"
+            ],
+            "tracks": [
+                "harlan",
+                "cutler",
+                "saltbrush"
+            ]
+        },
+        {
             "id": "all_dirtovals",
             "title": "Dirt Ovals",
             "info": "Sprint car and three late models on three ovals",
@@ -495,12 +550,13 @@
         {
             "id": "dirt70",
             "title": "1970s Dirt Late Models",
-            "info": "Two home-built dirt racers: round fenders with a finned spoiler, and a fastback coupe",
+            "info": "Three home-built dirt racers: round fenders with a finned spoiler, a fastback coupe and a two-door in green sunburst",
             "kind": "cars",
             "order": 96,
             "cars": [
                 "kelb8",
-                "burd8"
+                "burd8",
+                "marl8"
             ],
             "tracks": []
         },
@@ -520,6 +576,18 @@
                 "kesk6",
                 "tsug6",
                 "ald12"
+            ],
+            "tracks": []
+        },
+        {
+            "id": "dirt70_new",
+            "title": "1970s Dirt Modifieds",
+            "info": "Two open-wheel dirt racers with side pipes: a white and red hatchback and a purple hardtop",
+            "kind": "cars",
+            "order": 97,
+            "cars": [
+                "ambr8",
+                "delm8"
             ],
             "tracks": []
         },
