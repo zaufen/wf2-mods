@@ -11,9 +11,9 @@
         "version": "4.5.0.0"
     },
     "base": {
-        "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/base-3d39cf6042.zip",
-        "size": 178314,
-        "sha256": "3D39CF6042EE63459D36157EBF0C175BC81A1B6F7D0DC7291860F33867653F31"
+        "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/base-a1cb1242e5.zip",
+        "size": 284568,
+        "sha256": "A1CB1242E511016F1BD09019EE90153DDF394BAE4A8F225119FAB8E00D01B462"
     },
     "items": [
         {
@@ -27,6 +27,18 @@
             "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/ald12-5d7f28f5db.zip",
             "size": 68730073,
             "sha256": "5D7F28F5DB0ECE470762C9C3D2D301D5F1256215FA3523E19FD59DAFB3CD9961"
+        },
+        {
+            "kind": "car",
+            "id": "burd8",
+            "name": "Burdette Cottonmouth",
+            "info": "Black, no. 6, 406 V8, rear-wheel drive",
+            "key": "0ECB3C627E3D8017EBA96700465F8256161546B290D4CF28077C29CE702E9BD4",
+            "sum": "25A78501B18C60EB2C2616208E966350CC9B05EDCD61F7409092E6ED86FDA013",
+            "full": 289869493,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/burd8-a0a62740ef.zip",
+            "size": 74315524,
+            "sha256": "A0A62740EFE88CAAA55F140A9A00F4245C5D23CAE37EE6EAE8BBCC2803170DFE"
         },
         {
             "kind": "car",
@@ -87,6 +99,18 @@
             "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/harz6-915fe01f64.zip",
             "size": 47847696,
             "sha256": "915FE01F64D70E212543C07F7A4322EF7EFB8397EF956B5AEA938BEEA8C7D2D6"
+        },
+        {
+            "kind": "car",
+            "id": "kelb8",
+            "name": "Kelbourne Copperhead",
+            "info": "Black, no. 41, 406 V8, rear-wheel drive",
+            "key": "825DF9F8483B7FDFD1B0CC0FAA6605700DBEECD4092DC904D7BE6B3F3B5044DB",
+            "sum": "8C394E90C32933A2F2495C5584DA2E07C4DEDF4EFF9B5B5820C97BE7B7CA21BA",
+            "full": 286772560,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/kelb8-c930129f57.zip",
+            "size": 73375413,
+            "sha256": "C930129F5764FD5A19BA1FD4B260595FFCA45BF2C9492E1A9BAEA5DE68D7F876"
         },
         {
             "kind": "car",
@@ -174,6 +198,18 @@
         },
         {
             "kind": "car",
+            "id": "talb8",
+            "name": "Tallbrook Late Model",
+            "info": "Dirt super late model, 870 hp V8",
+            "key": "68BACC6ADCB7B658ABCB84AA5907F8CE57B21A5F1BB346A2E821DC666B73D29F",
+            "sum": "37CB7C9BC83818006EFFD2A13A76413D428FC0947888E58574CD594808F8B3DF",
+            "full": 292910611,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/talb8-f436d694f3.zip",
+            "size": 76892918,
+            "sha256": "F436D694F3F6BF66479B516AE3BBB71943F85CED668FEDCDEA1B139C39F59DDC"
+        },
+        {
+            "kind": "car",
             "id": "thrn6",
             "name": "Thornbury R6",
             "info": "Green, no. 5, the easiest to drive",
@@ -234,6 +270,18 @@
         },
         {
             "kind": "car",
+            "id": "wend4",
+            "name": "Wendrick 410 Sprint",
+            "info": "Winged 410 dirt sprint car, 930 hp methanol V8",
+            "key": "A1A2B3B009BEAC10F8844DC64D9FA1FAB62E4DB3179FFD692AB6D18CA91F14DD",
+            "sum": "D8CB8474A6FAF9835E8D14BE89B752C017184ED5CB4572028CD4BB0FBFC3997A",
+            "full": 314763640,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/wend4-b1ca6d83d9.zip",
+            "size": 95813086,
+            "sha256": "B1CA6D83D98E2A77CE194EC7BAD9CD35AF837B9D787E35B34D58C874A3D905AE"
+        },
+        {
+            "kind": "car",
             "id": "whit4",
             "name": "Whitlock Mesa Turbo",
             "info": "White with blue and red wedges, no. 52, turbo four, rear-wheel drive",
@@ -270,6 +318,18 @@
         },
         {
             "kind": "track",
+            "id": "cutler",
+            "name": "Cutler Bottom Raceway",
+            "info": "590 m around",
+            "key": "1F53304439921FA9BD5B098A6B3B1EB3F0774039AFE7273E05E6CDC3EE84E799",
+            "sum": "1F53304439921FA9BD5B098A6B3B1EB3F0774039AFE7273E05E6CDC3EE84E799",
+            "full": 71996706,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/cutler-262455d017.zip",
+            "size": 58338979,
+            "sha256": "262455D0173F19DE0B9B4A95927B7FE9879BFDCFB443291F23676F81421B33B3"
+        },
+        {
+            "kind": "track",
             "id": "halden",
             "name": "Halden Boards",
             "info": "Short board oval, 0.8 km",
@@ -282,6 +342,18 @@
         },
         {
             "kind": "track",
+            "id": "harlan",
+            "name": "Harlan Ridge Speedway",
+            "info": "The big one, 840 m around",
+            "key": "C98E4C3469F2F3FF39010282104D32FB85D7543B84AA1114915754684BDA00D5",
+            "sum": "C98E4C3469F2F3FF39010282104D32FB85D7543B84AA1114915754684BDA00D5",
+            "full": 68396806,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/harlan-1add39b759.zip",
+            "size": 54582231,
+            "sha256": "1ADD39B759EB011C64F7D918F1CEF87DD7A7982DE8C661D9BD322593359B4A43"
+        },
+        {
+            "kind": "track",
             "id": "orsenne",
             "name": "Val d'Orsenne",
             "info": "Long road course with big climbs, 8.7 km",
@@ -291,6 +363,18 @@
             "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/orsenne-7020300858.zip",
             "size": 101493268,
             "sha256": "7020300858EB49226D7CC064723AE462C67B367AFAD27664A3C99E7BED12B532"
+        },
+        {
+            "kind": "track",
+            "id": "saltbrush",
+            "name": "Saltbrush Bullring",
+            "info": "The smallest, 420 m around",
+            "key": "0334769FBBC2994CF2304B1AFFD79567B3B14A8BA10A0A7144EAF28DA82F0F03",
+            "sum": "0334769FBBC2994CF2304B1AFFD79567B3B14A8BA10A0A7144EAF28DA82F0F03",
+            "full": 55184676,
+            "url": "https://github.com/zaufen/wf2-mods/releases/download/mods-1/saltbrush-3616a122bc.zip",
+            "size": 44075077,
+            "sha256": "3616A122BC24E7CB110943FE2302B15092F5A77D8EF3794C89E64BE4A538E439"
         },
         {
             "kind": "track",
@@ -378,6 +462,49 @@
             ]
         },
         {
+            "id": "tracks_dirtovals",
+            "title": "Dirt Ovals",
+            "info": "Three ovals, from half a mile to a tiny bullring",
+            "kind": "tracks",
+            "order": 30,
+            "cars": [],
+            "tracks": [
+                "harlan",
+                "cutler",
+                "saltbrush"
+            ]
+        },
+        {
+            "id": "all_dirtovals",
+            "title": "Dirt Ovals",
+            "info": "Sprint car and three late models on three ovals",
+            "kind": "both",
+            "order": 50,
+            "cars": [
+                "wend4",
+                "talb8",
+                "kelb8",
+                "burd8"
+            ],
+            "tracks": [
+                "harlan",
+                "cutler",
+                "saltbrush"
+            ]
+        },
+        {
+            "id": "dirt70",
+            "title": "1970s Dirt Late Models",
+            "info": "Two home-built dirt racers: round fenders with a finned spoiler, and a fastback coupe",
+            "kind": "cars",
+            "order": 96,
+            "cars": [
+                "kelb8",
+                "burd8"
+            ],
+            "tracks": []
+        },
+        {
             "id": "imsa3",
             "title": "IMSA Legends",
             "info": "Three rivals from each era: 1970s wide-bodies, early 1980s turbos and prototypes",
@@ -393,6 +520,18 @@
                 "kesk6",
                 "tsug6",
                 "ald12"
+            ],
+            "tracks": []
+        },
+        {
+            "id": "specials",
+            "title": "Specials",
+            "info": "One of a kind",
+            "kind": "cars",
+            "order": 200,
+            "cars": [
+                "wend4",
+                "talb8"
             ],
             "tracks": []
         }
